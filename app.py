@@ -9,7 +9,7 @@ with open('model.pkl', 'rb') as file:
 # Define the customized ranges for each feature based on dataset statistics
 custom_ranges = {
     'Engine rpm': (61.0, 2239.0),
-    'Lub oil pressure': (0.003384, 7.265566),
+    'Lub oil pressure': (0.003384, 7.265566), 
     'Fuel pressure': (0.003187, 21.138326),
     'Coolant pressure': (0.002483, 7.478505),
     'lub oil temp': (71.321974, 89.580796),
